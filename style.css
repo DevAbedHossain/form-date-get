@@ -1,0 +1,17 @@
+* {
+  margin: 0px auto;
+}
+body {
+  margin: 100px;
+}
+/* input[type="range"] {
+  width: 150px;
+  margin: 15px 0px;
+}
+input[type="color"] {
+  width: 150px;
+  margin: 15px 0px;
+} */
+input {
+  display: block;
+}
